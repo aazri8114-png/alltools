@@ -1,0 +1,11 @@
+{
+  "name": "alltools",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@jsquash/webp": "^1.4.0",
+    "@napi-rs/canvas": "^0.1.65",
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0"
+  }
+}
